@@ -52,7 +52,7 @@
 
 /* Begin PBXFileReference section */
 		D94F6BD12D8A7EA900F8A6C3 /* MedoDelirio - BETA.xctestplan */ = {isa = PBXFileReference; lastKnownFileType = text; path = "MedoDelirio - BETA.xctestplan"; sourceTree = "<group>"; };
-		D9625E7A28238F9A00080852 /* MedoDelirio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MedoDelirio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D9625E7A28238F9A00080852 /* CAO.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CAO.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D9625E8A28238F9B00080852 /* MedoDelirioBrasiliaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MedoDelirioBrasiliaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D9E6B33A2CA0EA49002FCB91 /* MedoDelirioWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MedoDelirioWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		D9E6B33C2CA0EA4A002FCB91 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
@@ -142,7 +142,7 @@
 		D9625E7B28238F9A00080852 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				D9625E7A28238F9A00080852 /* MedoDelirio.app */,
+				D9625E7A28238F9A00080852 /* CAO.app */,
 				D9625E8A28238F9B00080852 /* MedoDelirioBrasiliaTests.xctest */,
 				D9E6B33A2CA0EA49002FCB91 /* MedoDelirioWidgetExtension.appex */,
 			);
@@ -191,7 +191,7 @@
 				D954371B2F61021D007F6093 /* FirebaseCrashlytics */,
 			);
 			productName = MedoDelirioBrasilia;
-			productReference = D9625E7A28238F9A00080852 /* MedoDelirio.app */;
+			productReference = D9625E7A28238F9A00080852 /* CAO.app */;
 			productType = "com.apple.product-type.application";
 		};
 		D9625E8928238F9B00080852 /* MedoDelirioBrasiliaTests */ = {
@@ -557,7 +557,8 @@
 				MARKETING_VERSION = "$(APP_VERSION)";
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_BUNDLE_IDENTIFIER = com.lucasdoreac.cao.beta;
-				PRODUCT_NAME = MedoDelirio;
+				PRODUCT_MODULE_NAME = MedoDelirio;
+				PRODUCT_NAME = CAO;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
@@ -603,7 +604,8 @@
 				MARKETING_VERSION = "$(APP_VERSION)";
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_BUNDLE_IDENTIFIER = com.lucasdoreac.cao;
-				PRODUCT_NAME = MedoDelirio;
+				PRODUCT_MODULE_NAME = MedoDelirio;
+				PRODUCT_NAME = CAO;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
@@ -630,7 +632,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MedoDelirio.app/MedoDelirio";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CAO.app/CAO";
 			};
 			name = Dev;
 		};
@@ -651,7 +653,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MedoDelirio.app/MedoDelirio";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CAO.app/CAO";
 			};
 			name = Prod;
 		};
